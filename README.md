@@ -2,6 +2,10 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
+> **Maintenance has moved.** The exporters for both games are now maintained in the [main CSLModernMap repository](https://github.com/Liuiuera/CSLModernMap/tree/main/codemod). Please report issues and propose changes [there](https://github.com/Liuiuera/CSLModernMap/issues).
+>
+> This repository is retained for historical reference. Earlier versions released under MIT retain that license. For current versions, see the [main repository’s licensing policy](https://github.com/Liuiuera/CSLModernMap/blob/main/LICENSING.md).
+
 The Cities: Skylines and Cities: Skylines II code mods for CSLModernMap. Both export the current city as a versioned `.cmm` map archive.
 
 This repository contains the in-game Code Mod source in `CS1/` and `CS2/`.
