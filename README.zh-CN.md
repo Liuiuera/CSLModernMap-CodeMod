@@ -2,6 +2,10 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
+> **维护已迁至主仓库。** 两代游戏的导出模组今后统一在 [CSLModernMap 主仓库](https://github.com/Liuiuera/CSLModernMap/tree/main/codemod)维护。问题反馈和改动建议请提交到[主仓库](https://github.com/Liuiuera/CSLModernMap/issues)。
+>
+> 本仓库仅供查阅历史。此前按 MIT 发布的版本继续适用原许可；后续版本请参阅[主仓库许可说明](https://github.com/Liuiuera/CSLModernMap/blob/main/LICENSING.md)。
+
 CSLModernMap 的《城市：天际线》和《城市：天际线 II》代码模组，可将当前城市导出为带版本号的 `.cmm` 地图归档。
 
 本仓库在 `CS1/`、`CS2/` 中分别存放两代游戏内模组源码，不包含查看器源码及预编译载荷。
